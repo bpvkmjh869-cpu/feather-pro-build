@@ -966,19 +966,19 @@
 /* Begin XCLocalSwiftPackageReference section */
 		330F68FF2DC03DF400D8C35D /* XCLocalSwiftPackageReference "NimbleKit" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = NimbleKit;
+			relativePath = LocalPackages/NimbleKit;
 		};
 		3349E7652DEFB46F00E317ED /* XCLocalSwiftPackageReference "IDeviceKitten" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = IDeviceKitten;
+			relativePath = LocalPackages/IDeviceKitten;
 		};
 		33693A062DC8BF5B00730215 /* XCLocalSwiftPackageReference "AltSourceKit" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = AltSourceKit;
+			relativePath = LocalPackages/AltSourceKit;
 		};
 		3371F5152DA91FDC00281AC6 /* XCLocalSwiftPackageReference "Zsign" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = Zsign;
+			relativePath = LocalPackages/Zsign;
 		};
 /* End XCLocalSwiftPackageReference section */
 

@@ -7,7 +7,11 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15-intel, macos-15]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:
       - name: Checkout
@@ -33,7 +37,7 @@ jobs:
       - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
-          name: Feather-unsigned-ipa
+          name: Feather-unsigned-ipa-${{ matrix.os }}
           path: packages/Feather.ipa
           if-no-files-found: error
           compression-level: 0

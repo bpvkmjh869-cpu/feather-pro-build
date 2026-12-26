@@ -1,0 +1,10 @@
+.DS_Store
+._*
+build/
+*.build/
+DerivedData/
+packages/
+Payload
+xcuserdata/
+*.xcuserstate
+deps/

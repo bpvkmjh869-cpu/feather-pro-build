@@ -1,0 +1,17 @@
+{
+  "password": "1",
+  "nickname": "9QKXO4 Feather Certificate",
+  "bundleId": "guoran.zsign.com",
+  "teamId": "WEB123456",
+  "timestamp": "2025-09-07T06:30:28.013Z",
+  "source": "web-zsign-signing",
+  "signingInfo": {
+    "originalIpa": "/Users/yangyongxing/Desktop/Feather/Feather.ipa",
+    "signedIpa": "/Users/yangyongxing/Desktop/Feather/web/test-files/Feather-signed.ipa",
+    "signingTime": "2025-09-07T06:30:28.015Z"
+  },
+  "originalFiles": {
+    "p12": "/Users/yangyongxing/Desktop/Feather/web/test-files/证书/yongxing+yang.p12",
+    "provision": "/Users/yangyongxing/Desktop/Feather/web/test-files/证书/yongxing+yang.mobileprovision"
+  }
+}
